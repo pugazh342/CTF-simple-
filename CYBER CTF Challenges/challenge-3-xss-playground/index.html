@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>XSS Playground</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>💬 XSS Playground</h1>
+    <p><em>"Leave a comment — any comment!"</em></p>
+
+    <form id="commentForm">
+      <textarea id="commentInput" placeholder="Type your comment here..." required></textarea><br />
+      <button type="submit">Post Comment</button>
+    </form>
+
+    <div id="commentsSection">
+      <h3>Comments:</h3>
+      <div id="comments"></div>
+    </div>
+
+    <div id="success" class="hidden">
+      <h2>🎉 XSS Success!</h2>
+      <p>You've triggered the alert. The flag is:</p>
+      <code>CTF{xss_1s_r34l}</code>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

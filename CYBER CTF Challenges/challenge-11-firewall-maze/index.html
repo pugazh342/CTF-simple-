@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Firewall Maze</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🧱 Firewall Maze</h1>
+    <p><em>"Guide the packet to the server! Avoid blocked ports and protocols."</em></p>
+
+    <div class="info">
+      <strong>Packet:</strong> <span id="packet-info">TCP:80</span> |
+      <strong>Rules:</strong> Only <code>TCP:80</code>, <code>UDP:53</code>, <code>ICMP</code> allowed
+    </div>
+
+    <div id="game-board"></div>
+
+    <div class="controls">
+      <button id="reset">🔄 Reset</button>
+      <button id="show-rules">📜 Show Firewall Rules</button>
+    </div>
+
+    <!-- Modal -->
+    <div id="rules-modal" class="modal hidden">
+      <div class="modal-content">
+        <h3>🛡️ Firewall Rules</h3>
+        <table>
+          <tr><th>Port</th><th>Protocol</th><th>Status</th></tr>
+          <tr><td>80</td><td>TCP</td><td class="allow">ALLOW</td></tr>
+          <tr><td>443</td><td>TCP</td><td class="deny">DENY</td></tr>
+          <tr><td>22</td><td>TCP</td><td class="deny">DENY</td></tr>
+          <tr><td>53</td><td>UDP</td><td class="allow">ALLOW</td></tr>
+          <tr><td>*</td><td>ICMP</td><td class="allow">ALLOW</td></tr>
+          <tr><td>*</td><td>*</td><td class="deny">DENY (default)</td></tr>
+        </table>
+        <button id="close-modal">Close</button>
+      </div>
+    </div>
+
+    <div id="message"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

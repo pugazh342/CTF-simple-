@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Secure Chat (MITM)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🔐 Secure Chat (MITM)</h1>
+    <p><em>"Alice and Bob think their chat is encrypted. Can you intercept it?"</em></p>
+
+    <!-- Chat Simulation -->
+    <div class="chat-box">
+      <h3>💬 Alice ↔ Bob (Encrypted)</h3>
+      <div id="encrypted-chat" class="messages">
+        <!-- Messages will be added by JS -->
+      </div>
+    </div>
+
+    <!-- Eavesdrop Panel -->
+    <div class="eavesdrop">
+      <h3>📡 Eavesdrop Console</h3>
+      <button id="intercept">📡 Intercept Traffic</button>
+      <div class="decrypt-tool">
+        <label>Known Plaintext (e.g., "Hi Bob!"):</label>
+        <input type="text" id="known-plaintext" value="Hi Bob!" />
+        <button id="crack-key">🔑 Crack XOR Key</button>
+        <div id="key-result"></div>
+      </div>
+      <div class="decrypt-msg">
+        <label>Decrypt Message (Hex):</label>
+        <input type="text" id="hex-ciphertext" readonly />
+        <button id="decrypt">🔓 Decrypt</button>
+        <div id="decrypted-output"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

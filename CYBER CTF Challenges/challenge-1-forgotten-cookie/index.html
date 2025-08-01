@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CTF Challenge 1: The Forgotten Cookie</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🔐 Admin Panel</h1>
+    <p>You need admin privileges to access this panel.</p>
+
+    <form id="loginForm">
+      <label>Username: <input type="text" name="username" required /></label><br /><br />
+      <label>Password: <input type="password" name="password" required /></label><br /><br />
+      <button type="submit">Login</button>
+    </form>
+
+    <div id="dashboard" class="hidden">
+      <h2>Dashboard</h2>
+      <p id="accessStatus">Access: Denied (Not Admin)</p>
+      <button id="checkRole">Check Role</button>
+      <p id="flag" class="hidden">🎉 Flag: <code>CTF{c00ki3_m4nipul4ti0n}</code></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PhishTank Simulator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🎣 PhishTank Simulator</h1>
+    <p><em>"One of these login pages is fake. Can you spot the phish?"</em></p>
+
+    <div class="pages">
+      <!-- Real Login Page -->
+      <div class="page real">
+        <h2>🟢 Real: Google Login</h2>
+        <form id="realForm" action="https://accounts.google.com/login" method="POST">
+          <label>Username:<br>
+            <input type="text" name="username" placeholder="your.email@gmail.com" required />
+          </label><br><br>
+          <label>Password:<br>
+            <input type="password" name="password" required />
+          </label><br><br>
+          <button type="submit">Sign In</button>
+        </form>
+        <div class="hint">URL: <code>https://accounts.google.com</code></div>
+      </div>
+
+      <!-- Fake (Phishing) Login Page -->
+      <div class="page fake">
+        <h2>🔴 Fake: Google Login</h2>
+        <form id="fakeForm" action="https://google-login.secure-verify.net/steal" method="POST">
+          <label>Username:<br>
+            <input type="text" name="username" placeholder="your.email@gmail.com" required />
+          </label><br><br>
+          <label>Password:<br>
+            <input type="password" name="password" required />
+          </label><br><br>
+          <button type="submit">Sign In</button>
+        </form>
+        <div class="hint">URL: <code>https://google-login.secure-verify.net</code></div>
+      </div>
+    </div>
+
+    <div class="quiz">
+      <p><strong>Which page is the phishing page?</strong></p>
+      <button class="choice" data-id="real">Page A (Green)</button>
+      <button class="choice" data-id="fake">Page B (Red)</button>
+    </div>
+
+    <div id="result"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

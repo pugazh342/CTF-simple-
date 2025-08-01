@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Password Cracker Simulator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🔐 Password Cracker Simulator</h1>
+    <p><em>"The password is hashed. Can you crack it?"</em></p>
+
+    <div class="info">
+      <p><strong>Hashed Password:</strong></p>
+      <code id="hash">ef92b778bafe771e89245b89ecbc08a44a4e166c06659911881f383d4473e94f</code>
+    </div>
+
+    <div class="cracker">
+      <label for="guess">Try a password:</label><br />
+      <input type="text" id="guess" placeholder="Enter password guess..." />
+      <button id="crack">Crack!</button>
+    </div>
+
+    <div class="result" id="result"></div>
+
+    <div class="wordlist">
+      <h3>💡 Wordlist (5 Common Passwords)</h3>
+      <ul>
+        <li>password</li>
+        <li>123456</li>
+        <li>admin</li>
+        <li>letmein</li>
+        <li>qwerty</li>
+      </ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
